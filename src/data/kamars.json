@@ -1,0 +1,32 @@
+[
+  {
+    "id": "kamar_00",
+    "name": "Ustadzah Ayuni",
+    "walikamar": "Ustadzah Ayuni"
+  },
+  {
+    "id": "kamar_01",
+    "name": "Ustadzah Mia",
+    "walikamar": "Ustadzah Mia"
+  },
+  {
+    "id": "kamar_02",
+    "name": "Ustadzah Salbiyah",
+    "walikamar": "Ustadzah Salbiyah"
+  },
+  {
+    "id": "kamar_04",
+    "name": "Ustadzah Salma",
+    "walikamar": "Ustadzah Salma"
+  },
+  {
+    "id": "kamar_05",
+    "name": "Ustadzah Syifaa",
+    "walikamar": "Ustadzah Syifaa"
+  },
+  {
+    "id": "kamar_06",
+    "name": "Ustadzah Adawiyah",
+    "walikamar": "Ustadzah Adawiyah"
+  }
+]

@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "kamar_00_santri_01",
+    "kamarId": "kamar_00",
+    "no": 1,
+    "name": "Ayu Aprilia",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_02",
+    "kamarId": "kamar_00",
+    "no": 2,
+    "name": "Valsha Ainun Gusri",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_03",
+    "kamarId": "kamar_00",
+    "no": 3,
+    "name": "Nazmia Ramadhini",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_04",
+    "kamarId": "kamar_00",
+    "no": 4,
+    "name": "Fatimah Zahra Nasution",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_05",
+    "kamarId": "kamar_00",
+    "no": 5,
+    "name": "Fadhila Gibrani",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_06",
+    "kamarId": "kamar_00",
+    "no": 6,
+    "name": "Nafsyira Putri",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_07",
+    "kamarId": "kamar_00",
+    "no": 7,
+    "name": "Fathul Jannah Hasibuan",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_08",
+    "kamarId": "kamar_00",
+    "no": 8,
+    "name": "Wulandari Vinky Setiadi",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_09",
+    "kamarId": "kamar_00",
+    "no": 9,
+    "name": "Zahwa Nur Hasanah",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_10",
+    "kamarId": "kamar_00",
+    "no": 10,
+    "name": "Zahwa Aulia Yudiningtyas",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_11",
+    "kamarId": "kamar_00",
+    "no": 11,
+    "name": "Gustihana Harahap",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_12",
+    "kamarId": "kamar_00",
+    "no": 12,
+    "name": "Revalina Ghalis Putriandari",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_13",
+    "kamarId": "kamar_00",
+    "no": 13,
+    "name": "Zahra Agustin",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_14",
+    "kamarId": "kamar_00",
+    "no": 14,
+    "name": "Arini Nur Fadilah",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_15",
+    "kamarId": "kamar_00",
+    "no": 15,
+    "name": "Ellyna Hafni Lubis",
+    "kelas": "9 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_16",
+    "kamarId": "kamar_00",
+    "no": 16,
+    "name": "Raisya Rahmadani",
+    "kelas": "9 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_17",
+    "kamarId": "kamar_00",
+    "no": 17,
+    "name": "Salsabila Nadhifa",
+    "kelas": "9 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_18",
+    "kamarId": "kamar_00",
+    "no": 18,
+    "name": "Mikaila Putri",
+    "kelas": "9 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_19",
+    "kamarId": "kamar_00",
+    "no": 19,
+    "name": "Jeni Rahmawati",
+    "kelas": "9 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_20",
+    "kamarId": "kamar_00",
+    "no": 20,
+    "name": "Afifah Zakiah Salwa",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_21",
+    "kamarId": "kamar_00",
+    "no": 21,
+    "name": "Diajeng Alia Maheswari P.N",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_22",
+    "kamarId": "kamar_00",
+    "no": 22,
+    "name": "Syifa Hayatul Kamila",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_23",
+    "kamarId": "kamar_00",
+    "no": 23,
+    "name": "Bilqis Intan Nurmala",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_24",
+    "kamarId": "kamar_00",
+    "no": 24,
+    "name": "Husna Hafizah Khayyira",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_25",
+    "kamarId": "kamar_00",
+    "no": 25,
+    "name": "Afifa Dila Riana",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_26",
+    "kamarId": "kamar_00",
+    "no": 26,
+    "name": "Zahira Nur Jannah Trianti",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_27",
+    "kamarId": "kamar_00",
+    "no": 27,
+    "name": "Avika Azzahra Putri",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_00_santri_28",
+    "kamarId": "kamar_00",
+    "no": 28,
+    "name": "Alfira Aulia Putri",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_01",
+    "kamarId": "kamar_01",
+    "no": 1,
+    "name": "Rizqiyah Cahyani",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_02",
+    "kamarId": "kamar_01",
+    "no": 2,
+    "name": "Khoirunnisa Melysam'iyah",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_03",
+    "kamarId": "kamar_01",
+    "no": 3,
+    "name": "Rifa Zalfia Muzaki",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_04",
+    "kamarId": "kamar_01",
+    "no": 4,
+    "name": "Sulistya Wulandari",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_05",
+    "kamarId": "kamar_01",
+    "no": 5,
+    "name": "Aisyah Faiza Althaf",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_06",
+    "kamarId": "kamar_01",
+    "no": 6,
+    "name": "Dinda Septia Rahmadinah",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_07",
+    "kamarId": "kamar_01",
+    "no": 7,
+    "name": "Mela Sugiarti",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_08",
+    "kamarId": "kamar_01",
+    "no": 8,
+    "name": "Rufaidah Wahidatun Nisa",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_09",
+    "kamarId": "kamar_01",
+    "no": 9,
+    "name": "Fitria Khoirunnisa",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_10",
+    "kamarId": "kamar_01",
+    "no": 10,
+    "name": "Nur Aisyah Rangkuti",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_11",
+    "kamarId": "kamar_01",
+    "no": 11,
+    "name": "Siti Fatimatuz Zahra",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_12",
+    "kamarId": "kamar_01",
+    "no": 12,
+    "name": "Tazkya Nurhaliza",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_13",
+    "kamarId": "kamar_01",
+    "no": 13,
+    "name": "Candy Cira Azzahra Ichwani",
+    "kelas": "9 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_14",
+    "kamarId": "kamar_01",
+    "no": 14,
+    "name": "Feby Zahra",
+    "kelas": "9 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_15",
+    "kamarId": "kamar_01",
+    "no": 15,
+    "name": "Indriani Sahroni",
+    "kelas": "9 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_16",
+    "kamarId": "kamar_01",
+    "no": 16,
+    "name": "Khoirul Liza",
+    "kelas": "9 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_17",
+    "kamarId": "kamar_01",
+    "no": 17,
+    "name": "Putri Naya Arianti",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_18",
+    "kamarId": "kamar_01",
+    "no": 18,
+    "name": "Tiara Nurassyifa",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_19",
+    "kamarId": "kamar_01",
+    "no": 19,
+    "name": "Dzakira Lubna Munifah",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_20",
+    "kamarId": "kamar_01",
+    "no": 20,
+    "name": "Aliifah Zahra Anjani",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_21",
+    "kamarId": "kamar_01",
+    "no": 21,
+    "name": "Sucy Aksim Ismail",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_22",
+    "kamarId": "kamar_01",
+    "no": 22,
+    "name": "Qiesha Rania Putri",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_23",
+    "kamarId": "kamar_01",
+    "no": 23,
+    "name": "Alisha Khaira Wilda",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_01_santri_24",
+    "kamarId": "kamar_01",
+    "no": 24,
+    "name": "Catur Aqirona Putri",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_01",
+    "kamarId": "kamar_02",
+    "no": 1,
+    "name": "Nadia Fatimah Azzahra",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_02",
+    "kamarId": "kamar_02",
+    "no": 2,
+    "name": "Aulia Riska Pulungan",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_03",
+    "kamarId": "kamar_02",
+    "no": 3,
+    "name": "Fachrina Aliqtia Nasution",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_04",
+    "kamarId": "kamar_02",
+    "no": 4,
+    "name": "Aulia Febianti",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_05",
+    "kamarId": "kamar_02",
+    "no": 5,
+    "name": "Sonya Amelia",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_06",
+    "kamarId": "kamar_02",
+    "no": 6,
+    "name": "Delisa Mutiara",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_07",
+    "kamarId": "kamar_02",
+    "no": 7,
+    "name": "Fatiha Munifa Tuzzahro",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_08",
+    "kamarId": "kamar_02",
+    "no": 8,
+    "name": "Hanifah Dwi Aulia",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_09",
+    "kamarId": "kamar_02",
+    "no": 9,
+    "name": "Sangrilla Indah Maharani",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_10",
+    "kamarId": "kamar_02",
+    "no": 10,
+    "name": "Aisyah Zahiyah Maulidia",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_11",
+    "kamarId": "kamar_02",
+    "no": 11,
+    "name": "Inayatus Solihah Batubara",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_12",
+    "kamarId": "kamar_02",
+    "no": 12,
+    "name": "Nabila",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_13",
+    "kamarId": "kamar_02",
+    "no": 13,
+    "name": "Tsabitah Malika Al Humaira",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_14",
+    "kamarId": "kamar_02",
+    "no": 14,
+    "name": "Ririn Fitriani",
+    "kelas": "9 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_15",
+    "kamarId": "kamar_02",
+    "no": 15,
+    "name": "Siti  Marsela",
+    "kelas": "9 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_16",
+    "kamarId": "kamar_02",
+    "no": 16,
+    "name": "Andini Aurelia Zalfa",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_17",
+    "kamarId": "kamar_02",
+    "no": 17,
+    "name": "Azzahro Nurfadilah",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_18",
+    "kamarId": "kamar_02",
+    "no": 18,
+    "name": "Putri Amalia",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_19",
+    "kamarId": "kamar_02",
+    "no": 19,
+    "name": "Stevi Febriani Haryanto",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_20",
+    "kamarId": "kamar_02",
+    "no": 20,
+    "name": "Tika Puspita Sari",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_21",
+    "kamarId": "kamar_02",
+    "no": 21,
+    "name": "Shopwatun Nabila",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_22",
+    "kamarId": "kamar_02",
+    "no": 22,
+    "name": "Nayla Hanna",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_23",
+    "kamarId": "kamar_02",
+    "no": 23,
+    "name": "Khaerunisa Aulia Putri",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_24",
+    "kamarId": "kamar_02",
+    "no": 24,
+    "name": "Astiana Putri Sabilla",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_25",
+    "kamarId": "kamar_02",
+    "no": 25,
+    "name": "Hafiza Khoirunnisa",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_02_santri_26",
+    "kamarId": "kamar_02",
+    "no": 26,
+    "name": "Adiella Ratu Negari",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_04_santri_01",
+    "kamarId": "kamar_04",
+    "no": 1,
+    "name": "Agnia Isnaini",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_04_santri_02",
+    "kamarId": "kamar_04",
+    "no": 2,
+    "name": "Laylatussyarifah",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_04_santri_03",
+    "kamarId": "kamar_04",
+    "no": 3,
+    "name": "Cyndi Claudia F. Laras",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_04_santri_04",
+    "kamarId": "kamar_04",
+    "no": 4,
+    "name": "Salsabila Azzahra",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_04_santri_05",
+    "kamarId": "kamar_04",
+    "no": 5,
+    "name": "Khairunnisa",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_04_santri_06",
+    "kamarId": "kamar_04",
+    "no": 6,
+    "name": "Riva Khairunnisa",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_04_santri_07",
+    "kamarId": "kamar_04",
+    "no": 7,
+    "name": "Aisyah Ulfah",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_04_santri_08",
+    "kamarId": "kamar_04",
+    "no": 8,
+    "name": "Farhana Nur Azizah",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_04_santri_09",
+    "kamarId": "kamar_04",
+    "no": 9,
+    "name": "Zalfa Najla",
+    "kelas": "9 MTS",
+    "isActive": true
+  },
+  {
+    "id": "kamar_04_santri_10",
+    "kamarId": "kamar_04",
+    "no": 10,
+    "name": "Amira",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_04_santri_11",
+    "kamarId": "kamar_04",
+    "no": 11,
+    "name": "Senandung Aqila",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_04_santri_12",
+    "kamarId": "kamar_04",
+    "no": 12,
+    "name": "Bella Prista",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_04_santri_13",
+    "kamarId": "kamar_04",
+    "no": 13,
+    "name": "Hasna Nur Fajriyah",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_04_santri_14",
+    "kamarId": "kamar_04",
+    "no": 14,
+    "name": "Shellyna Maylany",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_04_santri_15",
+    "kamarId": "kamar_04",
+    "no": 15,
+    "name": "Khaula Raya Nur Masruroh",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_04_santri_16",
+    "kamarId": "kamar_04",
+    "no": 16,
+    "name": "Denova Velly Suherman",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_04_santri_17",
+    "kamarId": "kamar_04",
+    "no": 17,
+    "name": "Anggita Rizki Zahra",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_04_santri_18",
+    "kamarId": "kamar_04",
+    "no": 18,
+    "name": "Sava Alzena Syakib",
+    "kelas": "7 MTS",
+    "isActive": true
+  },
+  {
+    "id": "kamar_05_santri_01",
+    "kamarId": "kamar_05",
+    "no": 1,
+    "name": "Zahra Nur Syamsi",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_05_santri_02",
+    "kamarId": "kamar_05",
+    "no": 2,
+    "name": "Nanda Rosdiana",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_05_santri_03",
+    "kamarId": "kamar_05",
+    "no": 3,
+    "name": "Azzahra Elsa",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_05_santri_04",
+    "kamarId": "kamar_05",
+    "no": 4,
+    "name": "Clarisa Azzaina",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_05_santri_05",
+    "kamarId": "kamar_05",
+    "no": 5,
+    "name": "R.S Rahma Nasriyah Khairani",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_05_santri_06",
+    "kamarId": "kamar_05",
+    "no": 6,
+    "name": "Kamilia Qotrunnada",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_05_santri_07",
+    "kamarId": "kamar_05",
+    "no": 7,
+    "name": "Aqila Fadiya Rahma",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_05_santri_08",
+    "kamarId": "kamar_05",
+    "no": 8,
+    "name": "Adzkiya Rifqoh Anjani",
+    "kelas": "9 MTS",
+    "isActive": true
+  },
+  {
+    "id": "kamar_05_santri_09",
+    "kamarId": "kamar_05",
+    "no": 9,
+    "name": "Rifa Fauziah Azzahra",
+    "kelas": "8 MTS",
+    "isActive": true
+  },
+  {
+    "id": "kamar_05_santri_10",
+    "kamarId": "kamar_05",
+    "no": 10,
+    "name": "Nazwa Nurlia Abidin",
+    "kelas": "8 MTS",
+    "isActive": true
+  },
+  {
+    "id": "kamar_05_santri_11",
+    "kamarId": "kamar_05",
+    "no": 11,
+    "name": "Nafisah Rizka Aulya",
+    "kelas": "7 MTS",
+    "isActive": true
+  },
+  {
+    "id": "kamar_05_santri_12",
+    "kamarId": "kamar_05",
+    "no": 12,
+    "name": "Arin Azzahra",
+    "kelas": "7 MTS",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_01",
+    "kamarId": "kamar_06",
+    "no": 1,
+    "name": "Candyta Posmita Sari",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_02",
+    "kamarId": "kamar_06",
+    "no": 2,
+    "name": "Zahra Yuwanita Bernadine",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_03",
+    "kamarId": "kamar_06",
+    "no": 3,
+    "name": "Intan Nur Annisa",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_04",
+    "kamarId": "kamar_06",
+    "no": 4,
+    "name": "Aina Tri Alfiana",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_05",
+    "kamarId": "kamar_06",
+    "no": 5,
+    "name": "Syafa Natul Husna",
+    "kelas": "12 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_06",
+    "kamarId": "kamar_06",
+    "no": 6,
+    "name": "Kurnia Oktaviani Budiningsih",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_07",
+    "kamarId": "kamar_06",
+    "no": 7,
+    "name": "Nadia Soraya",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_08",
+    "kamarId": "kamar_06",
+    "no": 8,
+    "name": "Siti Masitoh",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_09",
+    "kamarId": "kamar_06",
+    "no": 9,
+    "name": "Afifatul Fitriyah",
+    "kelas": "11 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_10",
+    "kamarId": "kamar_06",
+    "no": 10,
+    "name": "Laili Ubaidah",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_11",
+    "kamarId": "kamar_06",
+    "no": 11,
+    "name": "Salsabila Ginting",
+    "kelas": "10 MA",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_12",
+    "kamarId": "kamar_06",
+    "no": 12,
+    "name": "Syarifah Aini",
+    "kelas": "9 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_13",
+    "kamarId": "kamar_06",
+    "no": 13,
+    "name": "Flora Falencia",
+    "kelas": "9 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_14",
+    "kamarId": "kamar_06",
+    "no": 14,
+    "name": "Anika Yadya Sholiha",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_15",
+    "kamarId": "kamar_06",
+    "no": 15,
+    "name": "Syakira Silva Nasywa",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_16",
+    "kamarId": "kamar_06",
+    "no": 16,
+    "name": "Ivana Althafunisa",
+    "kelas": "8 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_17",
+    "kamarId": "kamar_06",
+    "no": 17,
+    "name": "Khaila Putri Kinanti",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_18",
+    "kamarId": "kamar_06",
+    "no": 18,
+    "name": "Eka Setiawati",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_19",
+    "kamarId": "kamar_06",
+    "no": 19,
+    "name": "Shakila Naisya Pratiwi",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_20",
+    "kamarId": "kamar_06",
+    "no": 20,
+    "name": "Fathan Najma Hadida",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_21",
+    "kamarId": "kamar_06",
+    "no": 21,
+    "name": "Widi Khanza Ellyana",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_22",
+    "kamarId": "kamar_06",
+    "no": 22,
+    "name": "Nahwa Annisa",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_23",
+    "kamarId": "kamar_06",
+    "no": 23,
+    "name": "Nazifa Nurafiqa Ahmad",
+    "kelas": "7 MTs",
+    "isActive": true
+  },
+  {
+    "id": "kamar_06_santri_24",
+    "kamarId": "kamar_06",
+    "no": 24,
+    "name": "Zifara Alya Abdillah",
+    "kelas": "7 MTs",
+    "isActive": true
+  }
+]

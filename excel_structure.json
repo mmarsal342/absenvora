@@ -1,0 +1,138 @@
+{
+  "Ustadzah Ayuni": {
+    "totalRows": 64,
+    "firstRows": [
+      [
+        "ABSENSI KEGIATAN HARIAN SANTRI"
+      ],
+      [],
+      [],
+      [
+        "KAMAR",
+        null,
+        "     :",
+        "…........................................"
+      ],
+      [
+        "WALIKAMAR",
+        null,
+        "     :",
+        "Ustzh 'Ayuni Hafidzotul Millah"
+      ]
+    ]
+  },
+  "Ustadzah Mia": {
+    "totalRows": 63,
+    "firstRows": [
+      [
+        "ABSENSI KEGIATAN HARIAN SANTRI"
+      ],
+      [],
+      [],
+      [
+        "KAMAR",
+        null,
+        "     :",
+        "…........................................"
+      ],
+      [
+        "WALIKAMAR",
+        null,
+        "     :",
+        "Ustzh Mia Siti Aminah"
+      ]
+    ]
+  },
+  "Ustadzah Salbiyah": {
+    "totalRows": 63,
+    "firstRows": [
+      [
+        "ABSENSI KEGIATAN HARIAN SANTRI"
+      ],
+      [],
+      [],
+      [
+        "KAMAR",
+        null,
+        "     :",
+        "…........................................"
+      ],
+      [
+        "WALIKAMAR",
+        null,
+        "     :",
+        "Ustzh Salbiah"
+      ]
+    ]
+  },
+  "Sheet1": {
+    "totalRows": 0,
+    "firstRows": []
+  },
+  "Ustadzah Salma": {
+    "totalRows": 63,
+    "firstRows": [
+      [
+        "ABSENSI KEGIATAN HARIAN SANTRI"
+      ],
+      [],
+      [],
+      [
+        "KAMAR",
+        null,
+        "     :",
+        "…........................................"
+      ],
+      [
+        "WALIKAMAR",
+        null,
+        "     :",
+        "Ustzh Salma Daffa Imania, S.Ag."
+      ]
+    ]
+  },
+  "Ustadzah Syifaa": {
+    "totalRows": 51,
+    "firstRows": [
+      [
+        "ABSENSI KEGIATAN HARIAN SANTRI"
+      ],
+      [],
+      [],
+      [
+        "KAMAR",
+        null,
+        "     :",
+        "…........................................"
+      ],
+      [
+        "WALIKAMAR",
+        null,
+        "     :",
+        "Ustzh Syifa Najwa Qurota Ayun"
+      ]
+    ]
+  },
+  "Ustadzah Adawiyah": {
+    "totalRows": 63,
+    "firstRows": [
+      [
+        "ABSENSI KEGIATAN HARIAN SANTRI"
+      ],
+      [],
+      [],
+      [
+        "KAMAR",
+        null,
+        "     :",
+        "…........................................"
+      ],
+      [
+        "WALIKAMAR",
+        null,
+        "     :",
+        "Ustzh Adawiyatussa'adah"
+      ]
+    ]
+  }
+}
